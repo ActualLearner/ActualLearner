@@ -5,8 +5,10 @@
 
 ### 🧰 Here is what I'm working on!  
 
-- 🔭 CS student at AAU, ALX graduate, A2SVian.
-- 🎯 Current focus: DSA (A2SV), Django, LLM tooling
+- 🔭 Final-year CS student at AAU, ALX ProDev Backend graduate, A2SVian
+- 🤖 AI Intern at iCog Labs
+- ☁️ Microsoft Certified: Azure Administrator Associate (AZ-104)
+- 🎯 Current focus: information retrieval, LLM evaluation, Django
 - 📍 Open to internships and collaborations
 
 <a href="https://github.com/404"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
@@ -25,6 +27,7 @@
 ![Git](https://img.shields.io/badge/Git-05122A?style=plastic&logo=Git&logoColor=F05032)
 ![Linux](https://img.shields.io/badge/Linux-05122A?style=plastic&logo=linux&logoColor=FCC624)
 ![GraphQL](https://img.shields.io/badge/GraphQL-05122A?style=plastic&logo=graphql&logoColor=E10098)
+![Azure](https://img.shields.io/badge/Azure-05122A?style=plastic&logo=microsoftazure&logoColor=0078D4)
 
 <details>
 <summary>View More</summary>
@@ -43,17 +46,17 @@
 
 ### 🚀 Featured Projects
 
-**NBE Navigator** – RAG chatbot API answering questions about NBE directives for FinTech compliance  
-`Python, Django, LangChain, pgvector, Gemini, Groq, Docker`
+**[Birr AI](https://birrai.tech)** – RAG app answering questions over 900+ Ethiopian regulatory documents with cited sources  
+`Python, Django, LangChain, pgvector, Gemini, Docker`
 
-**EvalBoard** – Full-stack LLM evaluation platform with 5 AI providers & live analytics dashboard  
-`Python, Django, React, LiteLLM, Docker, SQLite`
+**[EvalBoard](https://evalboard.abdellah-shafi.dev)** – LLM evaluation dashboard across 5 AI providers with live analytics  
+`Python, Django, React, Recharts`
 
-**Virtual Blood Bank (VBB)** – REST API for Ethiopian healthcare blood inventory & donation management  
+**[Virtual Blood Bank](https://github.com/ActualLearner/vbb_backend)** – REST API for Ethiopian healthcare blood inventory and requests  
 `Django, DRF, Docker, PostgreSQL, CI/CD`
 
-**E-Commerce REST API** – Scalable shopping platform with Chapa payment gateway integration  
-`Python, DRF, Docker, PostgreSQL, Chapa`
+**[MyDocker](https://github.com/ActualLearner/mydocker)** – Container runtime in C++ from scratch  
+`C++, Linux namespaces, cgroups`
 
 ---
 
