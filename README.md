@@ -49,6 +49,9 @@
 **[Birr AI](https://birrai.tech)** – RAG app answering questions over 900+ Ethiopian regulatory documents with cited sources  
 `Python, Django, LangChain, pgvector, Gemini, Docker`
 
+**Thera** – Voice-driven Linux desktop agent: spoken goals become LLM-planned desktop actions  
+`Python, Rust, Tauri, Groq, Deepgram`
+
 **[EvalBoard](https://evalboard.abdellah-shafi.dev)** – LLM evaluation dashboard across 5 AI providers with live analytics  
 `Python, Django, React, Recharts`
 
